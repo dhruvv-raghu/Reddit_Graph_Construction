@@ -1,0 +1,1142 @@
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2008
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2009
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2010
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2011
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2012
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2013
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    EXTRACT(MONTH FROM TIMESTAMP_SECONDS(created_utc)) AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    fh-bigquery.reddit_comments.2014
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year, month
+
+UNION ALL
+
+-- 2015
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    1 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_01`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    2 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_02`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    3 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_03`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    4 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_04`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    5 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_05`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    6 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_06`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    7 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_07`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    8 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_08`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    9 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_09`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    10 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_10`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    11 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_11`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    12 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2015_12`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+-- Repeat similar structure for each year from 2016 to 2019, updating both the table name and month value for each segment.
+UNION ALL
+
+-- 2016
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    1 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_01`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    2 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_02`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    3 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_03`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    4 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_04`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    5 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_05`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    6 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_06`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    7 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_07`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    8 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_08`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    9 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_09`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    10 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_10`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    11 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_11`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    12 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2016_12`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+-- 2017
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    1 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_01`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    2 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_02`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    3 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_03`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    4 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_04`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    5 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_05`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    6 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_06`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    7 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_07`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    8 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_08`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    9 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_09`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    10 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_10`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    11 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_11`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    12 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2017_12`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+-- 2018
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    1 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_01`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    2 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_02`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    3 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_03`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    4 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_04`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    5 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_05`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    6 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_06`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    7 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_07`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    8 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_08`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    9 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_09`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    10 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_10`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    11 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_11`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    12 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2018_12`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+-- 2019
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    1 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_01`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    2 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_02`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    3 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_03`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    4 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_04`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    5 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_05`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    6 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_06`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    7 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_07`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    8 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_08`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    9 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_09`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    10 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_10`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    11 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_11`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year
+
+UNION ALL
+
+SELECT 
+    subreddit,
+    EXTRACT(YEAR FROM TIMESTAMP_SECONDS(created_utc)) AS year,
+    12 AS month,
+    COUNT(DISTINCT author) AS unique_commentators,
+    COUNT(id) AS total_comments,
+    SUM(ups) AS total_upvotes,
+    SUM(CASE WHEN author = '[deleted]' THEN 1 ELSE 0 END) AS deleted_comments
+FROM 
+    `fh-bigquery.reddit_comments.2019_12`
+WHERE 
+    subreddit IN ('politics', 'programming', 'business')
+GROUP BY 
+    subreddit, year

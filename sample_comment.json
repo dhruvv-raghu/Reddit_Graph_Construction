@@ -1,0 +1,236 @@
+[
+{
+  "author": "[deleted]",
+  "id": "cc620",
+  "parent_id": "t1_cc5ng",
+  "body": "I love this kind of thing, it's what keeps me interested in programming as a hobby.\r\n\r\nThis is a little program I wrote a while back.  Extremely crude compared to the tic-tac-toe one, of course, but I was sorta proud of it.\r\n\r\n    main(K){K=-409;while(K++-1098)putch\r\n    (K&gt;=0?\"oh000707&gt;0000?oP001`1cW0003\\\r\n    Ph000L0L1`000h70007070L000&gt;1`N0O`O\\\r\n    c_P003PLOhOlOlkh000h&gt;7&gt;7?7?&gt;L000?o\\\r\n    SQcQcQcW0003oholhLhLi`000h7?o&gt;7&gt;7&gt;\\\r\n    L000&gt;1cP3QcQcW0003PLLLLlLli`000h77\\\r\n    n7o7o&gt;N000&gt;0hN0O`OcSP\"[K/6]-48&amp;32&gt;&gt;\r\n    K%6?33:32:32);}\r\n\r\nMost likely no-one'll bother to compile it, but still, it pleased me :-)",
+  "link_id": "t3_c4qu",
+  "score": 7,
+  "ups": 7
+},
+{
+  "author": "[deleted]",
+  "id": "cc62w",
+  "parent_id": "t1_cc487",
+  "score": -1,
+  "ups": -1,
+  "body": "[deleted]",
+  "link_id": "t3_c40h"
+},
+{
+  "score": 1,
+  "ups": 1,
+  "body": "There needs to be another box, with an arrow pointing to assembly programmers, which reads \"Real Programmers who don't need no steeenking assemblers\"",
+  "link_id": "t3_c40h",
+  "author": "dfranke",
+  "id": "cc65f",
+  "parent_id": "t3_c40h"
+},
+{
+  "author": "phil_g",
+  "id": "cc65k",
+  "parent_id": "t1_cc5yi",
+  "ups": 2,
+  "score": 2,
+  "body": "Yes, my first thought when I read it was, \"It's always amusing to find people all starry-eyed about a new programming technique that Lisp's had for decades.\"",
+  "link_id": "t3_c5lk"
+},
+{
+  "link_id": "t3_c40h",
+  "body": "You'd be surprised at the cash one can make by being a 'picked-on' VB/C# programmer.  The government likes Microsoft products, after all.",
+  "score": 0,
+  "ups": 0,
+  "parent_id": "t1_cc53x",
+  "id": "cc65t",
+  "author": "RSquared"
+},
+{
+  "link_id": "t3_c60z",
+  "body": "All great ideas in 1.7, although I'm not sure of the benefits of why let is better than var as loop variables.  But that's just a nit.\r\n\r\nWill be back again to read more when more text is filled in.",
+  "score": 0,
+  "ups": 0,
+  "parent_id": "t3_c60z",
+  "id": "cc662",
+  "author": "skykam"
+},
+{
+  "score": 2,
+  "ups": 2,
+  "link_id": "t3_c40h",
+  "body": "It is only natural to get paid more to do the programming equivalent of eating shit than to do something that is actually considered fun by most people doing it.",
+  "parent_id": "t1_cc5mz",
+  "id": "cc663",
+  "author": "Taladar"
+},
+{
+  "id": "cc66y",
+  "parent_id": "t3_c60z",
+  "author": "senzei",
+  "score": 18,
+  "ups": 18,
+  "link_id": "t3_c60z",
+  "body": "It is nice to see improvements to JS, but I see two big problems here:\r\n\r\n1) We have no idea when, if ever, Internet Explorer will support these features.\r\n2) There still is no packaging mechanism, which makes anything aside from very basic code sharing mechanics a huge pain in the ass."
+},
+{
+  "parent_id": "t1_cc663",
+  "id": "cc67c",
+  "author": "[deleted]",
+  "score": 9,
+  "ups": 9,
+  "link_id": "t3_c40h",
+  "body": "when did interface-oriented programming become the equivalent of eating shit?"
+},
+{
+  "id": "cc67k",
+  "parent_id": "t1_cc4x9",
+  "author": "thedaniel",
+  "score": 5,
+  "ups": 5,
+  "link_id": "t3_c40h",
+  "body": "The Korean alphabet is astonishingly logical (it was, after all, designed rather than evolved), and it has a very limited amount of sounds available. I'd say it is a contender - and as far as \"nothing will ever be able to compete with Hebrew\", you may have a point to your hyperbole if we are talking about competing on structural merits alone, but if we are talking the 'market' of what people will actually *use*, Hebrew will never compete with chinese, english, etc. in our lifetimes."
+},
+{
+  "score": 3,
+  "ups": 3,
+  "link_id": "t3_c3ht",
+  "body": "sorry for that, i'm pretty new, i just used the original title.",
+  "id": "cc67z",
+  "parent_id": "t1_cc5eu",
+  "author": "danielcloutier"
+},
+{
+  "score": 1,
+  "ups": 1,
+  "link_id": "t3_c60z",
+  "body": "[deleted]",
+  "id": "cc69o",
+  "parent_id": "t1_cc662",
+  "author": "[deleted]"
+},
+{
+  "body": "Here's what W is probably thinking: \"Who knew [eunuchs](http://en.wikipedia.org/wiki/Eunuch) was so powerful?\"\r\n\r\n",
+  "link_id": "t3_c5jn",
+  "score": 2,
+  "ups": 2,
+  "author": "pornholio21",
+  "id": "cc69p",
+  "parent_id": "t3_c5jn"
+},
+{
+  "id": "cc69q",
+  "parent_id": "t3_c60z",
+  "author": "[deleted]",
+  "score": 11,
+  "ups": 11,
+  "link_id": "t3_c60z",
+  "body": "this headline underscores everything thats wrong with the Lisp fanboy culture prevalent on reddit.  they constantly brag on Lisp as though its Lake Wobegon, where all the code is good looking and all the programmers above average.  however if some other language has the common sense to borrow concepts from Lisp, they label it as \"stealing\""
+},
+{
+  "id": "cc69r",
+  "parent_id": "t3_c60z",
+  "author": "Zak",
+  "link_id": "t3_c60z",
+  "body": "I'm not sure what the point of `let function` is. Is there a difference between\r\n\r\n    let function f(x) { return 1 + x; }\r\n\r\nand\r\n\r\n    let f = function(x) { return 1 + x; }\r\n\r\n?",
+  "score": 2,
+  "ups": 2
+},
+{
+  "score": -1,
+  "ups": -1,
+  "link_id": "t3_c566",
+  "body": "I'm not sure I agree. \r\n\r\n3D graphics is not really all that math-intensive, and rarely do you ever use calculus. Trig and basic algebra come up a lot, though. \r\n\r\nI still think the math you take in college is important. If nothing else, at least you'll know there isn't all that much to it - otherwise you're susceptible to other programmers trying to make things sound more complicated than they are. Knowing what someone means when they say \"the 2nd derivative of this function is continuous\" is good.",
+  "id": "cc6a0",
+  "parent_id": "t1_cc5f4",
+  "author": "conrad_hex"
+},
+{
+  "body": "[deleted]",
+  "link_id": "t3_c40h",
+  "score": 7,
+  "ups": 7,
+  "author": "[deleted]",
+  "parent_id": "t1_cc58p",
+  "id": "cc6a6"
+},
+{
+  "ups": -2,
+  "score": -2,
+  "body": "Heh. Funny. That sad things is, I get the reference and listen to that every weekend. :-)",
+  "link_id": "t3_c60z",
+  "author": "claco",
+  "id": "cc6a7",
+  "parent_id": "t1_cc69q"
+},
+{
+  "score": 1,
+  "ups": 1,
+  "body": "[deleted]",
+  "link_id": "t3_c60z",
+  "author": "[deleted]",
+  "parent_id": "t1_cc69r",
+  "id": "cc6ac"
+},
+{
+  "author": "hamsterboy",
+  "id": "cc6ad",
+  "parent_id": "t1_cc69r",
+  "score": 11,
+  "ups": 11,
+  "body": "You're right, there's no difference in your example. Try this:\r\n\r\n    f = function(x) { return 1 + x; }\r\n    f(3); /* returns 4 */\r\n    let ( f = function(x) { return 2+x; } )\r\n    {\r\n      f(3); /* returns 5 */\r\n    }\r\n    f(3); /* returns 4 */\r\n\r\nIt's a way of overriding a variable _temporarily_. Now assume bigFunc writes out a bunch of HTML, but depends on the global variable X, which is a string used for line breaks. Now assume you want to use &lt;hr&gt; tags rather than the default &lt;br&gt;:\r\n\r\n    let (X=\"hr\") bigFunc();\r\n\r\nMore succinct than this:\r\n\r\n    oldX = X;\r\n    X = \"hr\";\r\n    bigFunc();\r\n    X = oldX;",
+  "link_id": "t3_c60z"
+},
+{
+  "author": "celoyd",
+  "parent_id": "t1_cc69q",
+  "id": "cc6ae",
+  "body": "Anger is justified: do you have any idea how hard it\u2019ll be to write good Lisp until JavaScript gives *let* back?",
+  "link_id": "t3_c60z",
+  "score": 41,
+  "ups": 41
+},
+{
+  "body": "People who complain about Lisp fanboys are just as annoying as Lisp fanboys, if not more.",
+  "link_id": "t3_c60z",
+  "score": 2,
+  "ups": 2,
+  "author": "lisp-hacker",
+  "id": "cc6b4",
+  "parent_id": "t1_cc69q"
+},
+{
+  "id": "cc6bo",
+  "parent_id": "t1_cc69q",
+  "author": "hamsterboy",
+  "link_id": "t3_c60z",
+  "body": "I think you're taking the word out of context. Lisp hackers should be used to other languages \"stealing\" features by now. In fact, from what I can tell, it's a badge of honor: you have something _worth stealing_. I think that word should be read in a jovial voice, not an angry one.",
+  "score": 12,
+  "ups": 12
+},
+{
+  "author": "hamsterboy",
+  "id": "cc6c5",
+  "parent_id": "t1_cc662",
+  "body": "I don't know JS behavior very well. Do \"var\" declarations hang about after the loop is closed? Example:\r\n\r\n    for (var i=0; i&lt;10; i++) { /* do something */ }\r\n    document.write(this.i); /* What does this do? */\r\n\r\nIf so, then _let_ will alleviate this, and keep simple loops from stomping on variables in the containing scope.",
+  "link_id": "t3_c60z",
+  "ups": 1,
+  "score": 1
+},
+{
+  "parent_id": "t1_cc56w",
+  "id": "cc6d1",
+  "author": "[deleted]",
+  "score": -8,
+  "ups": -8,
+  "link_id": "t3_c566",
+  "body": "[deleted]"
+},
+{
+  "author": "writetoalok",
+  "id": "cc6db",
+  "parent_id": "t1_cbqoe",
+  "body": "And what do you think about well coordinate open source projects? Do they require face to face communication? Or even billions of dollars worth of software services projects being run from offshore. Is there face to face communication there?",
+  "link_id": "t3_bnx2",
+  "ups": 1,
+  "score": 1
+}
+]
